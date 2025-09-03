@@ -21,7 +21,7 @@
 #include <iostream>
 #include <utility>
 
-constexpr iox::units::Duration CYCLE_TIME = iox::units::Duration::fromSeconds(1);
+constexpr iox::units::Duration CYCLE_TIME = iox::units::Duration::fromMilliseconds(1);
 
 auto main() -> int {
     using namespace iox2;
